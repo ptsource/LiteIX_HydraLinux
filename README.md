@@ -19,6 +19,26 @@ PTSource HydraLinux and PTSource LiteIX are lightweight operating system distrib
 <img src="/images/01.PNG" width="33%"><img src="/images/02.PNG" width="33%"><img src="/images/03.PNG" width="33%">
 <img src="/images/04.PNG" width="33%"><img src="/images/05.PNG" width="33%"><img src="/images/06.PNG" width="33%">
 
+## Features 
+
+* Runs in any capable x86 emulator (MiniVM, VirtualBOX, VMWare, QEMU) or in real hardware
+* Runs on 386/486 with 8MB+ RAM (Console) 32MB+ RAM (X)
+* Runs on EXT2 partition with 400-800 Mb of hard disk space
+* Auto configuration when running in [PTSource MiniVM](https://store.ptsource.eu/soft/ptminivm/start) (runs out of the box)
+* Kernel sources included
+* Standard base system (Shell, basic utils, etc.)
+* Console applications (Editors, MP3player, Midnight Commander, RPM, etc.)
+* Networking software (Lynx, News, Pine, BitchX, Samba, FTP, etc.)
+* Development (Compilers, libs, Perl, Python, etc.)
+* Package Manager (installpkg, removepkg, makepkg, explodepkg)
+* X-Windows v3.3.6
+* FVWM2 & KDE X-Windows environments
+* Various X applications (Netscape, editors, image viewer, games, etc.)
+* GNOME Applications (GIMP, Gnumeric etc.)
+* Optimized and updated for stability and usability
+* Optimized for [PTSource MiniVM](https://store.ptsource.eu/soft/ptminivm/start)
+
+
 ## Homepage & Group
 [![Visit homepage.](/images/homepage-here-yellowgreen.svg)](https://wiki.ptsource.eu/start)
 [![Visit group.](/images/facebook.svg)](https://www.facebook.com/groups/retrosoftware)
