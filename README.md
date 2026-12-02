@@ -15,6 +15,10 @@ PTSource HydraLinux and PTSource LiteIX are lightweight operating system distrib
 
 [![Maintenance](/images/maintained.svg)](#) [![You can download here.](/images/version-3r2-red.svg)](#) [![You can download here.](/images/download-here-green.svg)](#) [![Help here.](/images/docs-here-blue.svg)](#)
 
+## Screenshots
+<img src="/images/01.PNG" width="33%"><img src="/images/02.PNG" width="33%"><img src="/images/03.PNG" width="33%">
+<img src="/images/04.PNG" width="33%"><img src="/images/05.PNG" width="33%"><img src="/images/06.PNG" width="33%">
+
 ## Homepage & Group
 [![Visit homepage.](/images/homepage-here-yellowgreen.svg)](https://wiki.ptsource.eu/start)
 [![Visit group.](/images/facebook.svg)](https://www.facebook.com/groups/retrosoftware)
