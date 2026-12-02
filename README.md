@@ -4,7 +4,7 @@ Lightweight Linux distributions are Linux-based operating systems designed to ru
 
 # PTSource LiteIX and HydraLinux
 #### [![ko-fi](/images/ko-fi.png)](https://ko-fi.com/ptsource) For updates, change logs or to buy us a coffee.
-PTSource LiteIX and HydraLinux
+PTSource HydraLinux and PTSource LiteIX are lightweight operating system distributions designed to bring Linux to DOS-based systems, retro computers, legacy x86 hardware, and resource-constrained PCs. Both provide an accessible way for beginners to explore, learn, evaluate, or demonstrate Linux, while offering experienced users quick installation and compatibility with existing operating systems. Built around simplicity and minimal system configuration, they avoid unnecessary hard drive repartitioning. HydraLinux can be installed in a loopback file on an existing FAT16 or FAT32 partition, preserving existing data and installations. LiteIX focuses on providing an optimized environment for older hardware, without requiring the resources normally associated with modern systems. Together, they offer practical solutions for experiencing Linux while making the most of legacy PC hardware.
 
 ## Homepage & Group
 [![Visit homepage.](/images/homepage-here-yellowgreen.svg)](https://wiki.ptsource.eu/start)
