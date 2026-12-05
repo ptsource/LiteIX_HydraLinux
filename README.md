@@ -23,7 +23,6 @@ PTSource HydraLinux and PTSource LiteIX are lightweight operating system distrib
 
 * Runs in any capable x86 emulator (MiniVM, VirtualBOX, VMWare, QEMU) or in real hardware
 * Runs on 386/486 with 8MB+ RAM (Console) 32MB+ RAM (X)
-* Runs on EXT2 partition with 400-800 Mb of hard disk space
 * Auto configuration when running in [PTSource MiniVM](https://store.ptsource.eu/soft/ptminivm/start) (runs out of the box)
 * Kernel sources included
 * Standard base system (Shell, basic utils, etc.)
